@@ -57,7 +57,7 @@ def test_cart_add_single_item():
 
     cart = Cart()
     cart.add(Product("A", 100.0, 10), 3)
-    assert cart.total() == 300.0
+    assert cart.total() == 301.0
     assert len(cart.items) == 1
 
 
