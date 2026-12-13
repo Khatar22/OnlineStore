@@ -611,5 +611,5 @@ dev = ["black (>=19.3b0) ; python_version >= \"3.6\"", "pytest (>=4.6.2)"]
 
 [metadata]
 lock-version = "2.1"
-python-versions = "3.14.3"
-content-hash = "aa3d407e677dfb4928ece78dd1d90e18b15c9badbc2808a79ff06da0a217b2df"
+python-versions = ">=3.14.3,<3.15"
+content-hash = "9cccfc8752724e3926721e10d402504e7c16ba5fa361089c6cb1f011db209b02"
